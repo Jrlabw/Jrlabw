@@ -4,8 +4,8 @@
 🎓 &nbsp;I'm currently studying Software Engineering at the Instituto Tecnológico Metropolitano (ITM) in Medellín, Colombia.\
 🌱 &nbsp;I'm on track for mastering Backend Development and English (aiming for C1).\
 ⛸️ &nbsp;In my free time, I am a high-performance speed skater, cyclist, and avid gamer.\
-💬 &nbsp;Feel free to reach out to me to discuss database optimization, Node.js/Python backend scaling, or IoT integrations.\
-✉️ &nbsp;You can shoot me an email at jrm290507@gmail.com! I'll try to respond as soon as I can.\
+💬 &nbsp;Feel free to reach out to me to discuss database optimization, Node.js/Python backend scaling.\
+✉️ &nbsp;You can shoot me an email at jrm290507@gmail.com! I'll try to respond as soon as I can.
 
 <img alt="Backend Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right" width="250"/>
 
